@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter Signup</title>
+    <link rel="stylesheet" href="css/portfolio.css">
+</head>
+
+<body>
+
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="nbh_A3_about.html">About</a></li>
+            <li><a href="nbh_A3_resume.html">Resume</a></li>
+            <li><a href="nbh_A3_web_skills.html">Web Skills</a></li>
+            <li><a href="communication.html">Communication</a></li>
+            <li><a href="problem_solving.html">Problem Solving</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+            <li><a href="newsletter.html">Newsletter</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <div class="section">
+
+            <h1>Newsletter Signup</h1>
+
+            <p>
+                Join the NovaMind AI newsletter to receive updates about technology,
+                web development, software development, and artificial intelligence.
+            </p>
+
+            <form onsubmit="return validateForm()">
+
+                <label for="firstname">First Name *</label><br>
+                <input type="text" id="firstname" maxlength="60" required><br><br>
+
+                <label for="lastname">Last Name *</label><br>
+                <input type="text" id="lastname" maxlength="60" required><br><br>
+
+                <label for="email">Email Address *</label><br>
+                <input type="email" id="email" maxlength="60" required><br><br>
+
+                <h2>Age Group</h2>
+
+                <input type="radio" name="age" value="15-25"> 15-25<br>
+                <input type="radio" name="age" value="26-35"> 26-35<br>
+                <input type="radio" name="age" value="36-45"> 36-45<br>
+                <input type="radio" name="age" value="46-55"> 46-55<br>
+                <input type="radio" name="age" value="55+"> 55+<br><br>
+
+                <h2>Areas of Interest</h2>
+
+                <input type="checkbox" name="interest" value="AI Solutions"> AI Solutions<br>
+                <input type="checkbox" name="interest" value="Web Development"> Web Development<br>
+                <input type="checkbox" name="interest" value="Software Development"> Software Development<br>
+                <input type="checkbox" name="interest" value="Data Analytics"> Data Analytics<br>
+                <input type="checkbox" name="interest" value="Cloud Computing"> Cloud Computing<br><br>
+
+                <label for="comments">Comments</label><br>
+                <textarea id="comments" cols="60" rows="4"></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nazid Bin Hasan. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

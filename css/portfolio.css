@@ -1,0 +1,241 @@
+body {
+    background-color: #0b1e3f;
+    color: white;
+    font-family: Arial, Helvetica, Verdana, sans-serif;
+    margin: 0;
+    padding: 0 20px;
+}
+
+/* Navigation bar styled as buttons */
+nav {
+    background-color: #06142e;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.nav-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-list li {
+    display: inline-block;
+}
+
+nav a {
+    background-color: #00bfff;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #009acd;
+    text-decoration: underline;
+}
+
+/* Headings */
+h1 {
+    color: #00bfff;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2, h3 {
+    color: #00bfff;
+}
+
+/* Links */
+a {
+    color: #00bfff;
+}
+
+/* Hero section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Image */
+.hero-image img {
+    width: 400px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.05);
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #00bfff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #009acd;
+    text-decoration: underline;
+}
+
+/* Main content section */
+.section {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Card design */
+.card {
+    background: #102a5c;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.highlight {
+    color: #00bfff;
+    font-weight: bold;
+}
+
+/* Lists */
+ul {
+    list-style-type: square;
+    line-height: 1.6;
+}
+
+ol {
+    list-style-type: upper-roman;
+    line-height: 1.6;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #00bfff;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #06142e;
+    color: #00bfff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    background-color: #06142e;
+}
+
+/* Extra heading and paragraph styling */
+#main-title {
+    text-decoration: underline;
+}
+
+.hero-text p {
+    text-align: left;
+}
+
+@media print {
+    nav {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+        font-size: 18px;
+    }
+
+    .card {
+        background: white;
+        color: black;
+        box-shadow: none;
+        border: 1px solid black;
+    }
+
+    h1, h2, h3 {
+        color: black;
+    }
+}
+
+nav ul li a {
+    letter-spacing: 1px;
+}
+
+/* Newsletter Form */
+
+form {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #00bfff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-right: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #009acd;
+}
